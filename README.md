@@ -1,4 +1,4 @@
-# Xperience by Kentico: Admin Design Components
+# Xperience by Kentico Labs: Admin Design Components
 
 [![CI: Build and Test](https://github.com/Kentico/xperience-by-kentico-admin-design-components/actions/workflows/ci.yml/badge.svg)](https://github.com/Kentico/xperience-by-kentico-admin-design-components/actions/workflows/ci.yml)
 
