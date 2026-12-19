@@ -331,7 +331,7 @@ function main() {
   }
 
   const registry = {
-    version: '1.0.0',
+    version: require(path.join(ROOT, 'package.json')).version,
     description: 'Xperience by Kentico admin UI component registry. Copy components directly into your project (shadcn model). All components require the shared files listed in "requires".',
     requires: {
       copy: [
